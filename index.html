@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Scientific Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.2/math.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="calculator">
+
+<div class="display">
+
+<div id="history"></div>
+
+<input type="text" id="screen" readonly>
+
+</div>
+
+<div class="buttons">
+
+<button class="gray" onclick="clearScreen()">AC</button>
+<button class="gray" onclick="deleteLast()">⌫</button>
+<button class="gray" onclick="toggleMode()">DEG</button>
+<button class="orange" onclick="append('/')">÷</button>
+
+<button onclick="append('sin(')">sin</button>
+<button onclick="append('cos(')">cos</button>
+<button onclick="append('tan(')">tan</button>
+<button class="orange" onclick="append('*')">×</button>
+
+<button onclick="append('asin(')">sin⁻¹</button>
+<button onclick="append('acos(')">cos⁻¹</button>
+<button onclick="append('atan(')">tan⁻¹</button>
+<button class="orange" onclick="append('-')">−</button>
+
+<button onclick="append('log(')">log</button>
+<button onclick="append('ln(')">ln</button>
+<button onclick="append('sqrt(')">√</button>
+<button class="orange" onclick="append('+')">+</button>
+
+<button onclick="append('(')">(</button>
+<button onclick="append(')')">)</button>
+<button onclick="append('%')">%</button>
+<button class="green" onclick="calculate()">=</button>
+
+<button onclick="append('7')">7</button>
+<button onclick="append('8')">8</button>
+<button onclick="append('9')">9</button>
+<button onclick="append('^')">xʸ</button>
+
+<button onclick="append('4')">4</button>
+<button onclick="append('5')">5</button>
+<button onclick="append('6')">6</button>
+<button onclick="square()">x²</button>
+
+<button onclick="append('1')">1</button>
+<button onclick="append('2')">2</button>
+<button onclick="append('3')">3</button>
+<button onclick="cube()">x³</button>
+
+<button onclick="append('0')">0</button>
+<button onclick="append('.')">.</button>
+<button onclick="append('pi')">π</button>
+<button onclick="append('e')">e</button>
+
+<button onclick="factorial()">x!</button>
+<button onclick="append('abs(')">|x|</button>
+<button onclick="append('exp(')">exp</button>
+<button onclick="inverse()">1/x</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
